@@ -677,6 +677,9 @@ odm/etc/customization/c999997/config.prop
 odm/etc/customization/c999998/config.prop
 odm/etc/customization/c999999/config.prop
 
+# Thermal engine
+oem/etc/thermal-engine.conf:vendor/etc/thermal-engine.conf
+
 # Touchscreen firmware
 vendor/firmware/touch_module_id_0x01.img
 
